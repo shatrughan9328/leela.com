@@ -14,3 +14,27 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+| Element | Meaning |
+|---|---|
+| `ui-carousel` | Main container |
+| `ui-carousel-viewport` | Visible window |
+| `ui-carousel-content` | Slides ka wrapper |
+| `ui-carousel-item` | Individual slide |
+| `ui-carousel-previous` | Previous slide control |
+| `ui-carousel-next` | Next slide control |
+
+
+
+## UI SDK Carousel Structure
+
+```mermaid
+flowchart TD
+    A["ui-carousel<br/>Main Container"]
+    A --> B["ui-carousel-viewport<br/>Visible Window"]
+    A --> C["ui-carousel-previous<br/>Previous Control"]
+    A --> D["ui-carousel-next<br/>Next Control"]
+    B --> E["ui-carousel-content<br/>Slides Wrapper"]
+    E --> F["ui-carousel-item<br/>Individual Slide"]
+```
