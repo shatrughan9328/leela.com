@@ -4,7 +4,10 @@ import Curosel from './components/Curosel';
 import Hotel_Resorts from '../components/Hotel_Resorts';
 import About from '../components/About';
 import Curatedoffers from '../components/Curatedoffers';
-
+import Experience from '../components/Experience';
+import Loyalty from '../components/Loyalty';
+import Footer from '../components/Footer';
+import "@fortawesome/fontawesome-free/css/all.min.css";
 function App() {
   return (
     <>
@@ -13,6 +16,9 @@ function App() {
       <Hotel_Resorts/>
       <About/>
       <Curatedoffers/>
+      <Experience/>
+      <Loyalty/>
+      <Footer/>
     </>
   );
 }

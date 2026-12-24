@@ -1,6 +1,8 @@
 
 import React from "react";
 import logo from "../assets/logo.svg";
+import { Link } from "react-router-dom";
+
 
 const Navbar = () => {
   return (
@@ -24,31 +26,27 @@ const Navbar = () => {
             </button>
 
             {/* Navigation Links */}
-            <ul className="flex flex-wrap items-center gap-8 text-sm font-medium">
-              <li>
-                <a href="/" className="text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]">
-                  Hotels
-                </a>
-              </li>
+          <ul className="flex flex-wrap items-center gap-8 text-sm font-medium">
 
-              <li>
-                <a href="/company" className="text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]">
-                  Company
-                </a>
-              </li>
+  <li>
+    <Link to="/" className="text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]">
+      Hotels
+    </Link>
+  </li>
 
-              <li>
-                <a href="/team" className="text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]">
-                  Team
-                </a>
-              </li>
+  <li>
+    <Link to="/experience" className="text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]">
+      Experiences
+    </Link>
+  </li>
 
-              <li>
-                <a href="/features" className="text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]">
-                  Features
-                </a>
-              </li>
-            </ul>
+  <li>
+    <Link to="/offer" className="text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]">
+      Offers
+    </Link>
+  </li>
+
+</ul>
 
           </div>
 
@@ -63,12 +61,12 @@ const Navbar = () => {
           <div className="flex items-center gap-4">
 
             {/* Login */}
-            <a
-              href="/login"
-              className="text-sm font-medium text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]"
-            >
-              Login
-            </a>
+           <Link
+  to="/login"
+  className="text-sm font-medium text-white transition-colors duration-500 group-hover:text-black hover:text-[#B89A66]"
+>
+  Login
+</Link>
 
             {/* Book Now */}
             <button className="border border-[#B89A66] bg-[#B89A66] px-6 py-2 text-sm tracking-widest text-black transition duration-300 hover:bg-transparent hover:text-[#B89A66]">
