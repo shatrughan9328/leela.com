@@ -5,6 +5,7 @@ import Navbar from "../components/Navbar";
 import ExperienceComponent from "../components/Experience";
 import Footer from "../components/Footer";
 import Loyalty from "../components/Loyalty";
+import FAQ from "../components/FAQ";
 
 const ExperiencePage = () => {
   return (
@@ -12,6 +13,7 @@ const ExperiencePage = () => {
         <Navbar/>
       <ExperienceComponent />
       <Loyalty/>
+      <FAQ/>
       <Footer/>
     </>
   );

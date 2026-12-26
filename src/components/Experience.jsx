@@ -9,7 +9,7 @@ import divider from "../assets/divider-img.svg";
 
 const Experience = () => {
   return (
-    <div className="w-full  bg-[#fdfcf6]">
+    <div className="w-full  bg-[#fdfcf6] mt-20">
 
       {/* Heading */}
       <div className="text-center mb-8">

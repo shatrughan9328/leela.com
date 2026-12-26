@@ -7,7 +7,7 @@ import Curated3 from "../assets/curated3.png";
 
 const Offer = () => {
   return (
-    <div className="w-full bg-[#fdfcf5] px-6 md:px-12 lg:px-16 py-16 ">
+    <div className="w-full bg-[#fdfcf5] px-6 md:px-12 lg:px-16 py-16 mt-10 ">
 
       {/* Heading */}
       <div className="text-center mb-14 mr-210">
